@@ -3,10 +3,10 @@ package ejercicios.depuracion;
 import java.util.Scanner;
 public class Ejemplo1While {
 
-    private int suma, num;
+    private int suma, numero;
     public Ejemplo1While() {
         this,suma = 0;
-        this,num = 0;
+        this,numero = 0;
     public static void main(String[] args) {
         int suma = 0, num;
         Scanner sc = new Scanner(System.in);
